@@ -1,0 +1,64 @@
+{
+ "body": {
+  "authors_check_rerun": {
+   "identical": true,
+   "last_line": "All checks of the recorded data and numerical bounds passed.",
+   "logs": [
+    "6713b68a2cbbb2dede285b39abfc54cb18ed00505b02425f50e1d93950dd9e51",
+    "6713b68a2cbbb2dede285b39abfc54cb18ed00505b02425f50e1d93950dd9e51"
+   ]
+  },
+  "claim": "EXACT check of recorded rows: all 46 step-1 and 15 step-2 recorded pairs are powerful pairs whose third term has a prime factor of exponent exactly one.",
+  "failures": [
+   "v1 of the independent checker used trial division and timed out on 30+ digit rows; replaced by v2 (Miller-Rabin + Pollard rho). v1 kept as src/emw_indep_check.v1_slow.py."
+  ],
+  "id": "EMW-TABLES-CHECK",
+  "independent_checker": {
+   "file": "src/emw_indep_check.py",
+   "result": {
+    "checker": "emw_indep_check.py",
+    "scope": "recorded rows only; completeness of the enumeration not checked",
+    "step1": {
+     "bad_rows": [],
+     "distinct_n": 46,
+     "rows": 46
+    },
+    "step2": {
+     "bad_rows": [],
+     "distinct_n": 15,
+     "rows": 15
+    },
+    "verdict": "PASS",
+    "version": 2
+   },
+   "runs": [
+    "f79a311f3ccb0368a90173bd3e1568fea5c05a4ed593756d6fc9cc60a0c96b7d",
+    "f79a311f3ccb0368a90173bd3e1568fea5c05a4ed593756d6fc9cc60a0c96b7d"
+   ],
+   "sha256": "b61cba7df22df706b9a6f34d7830ed9191acd6821472837ade9dea4ea078c5ab"
+  },
+  "labels": {
+   "clay_proof": 0,
+   "result_type": "EXACT (row check)",
+   "theorem_status": "conditional on the paper's reductions and enumeration"
+  },
+  "not_claimed": [
+   "Completeness of the enumeration (the lattice searches were not rerun)",
+   "The Erdos-Mollin-Walsh theorem or the height bounds"
+  ],
+  "planted": {
+   "E1": "FAIL",
+   "E2": "FAIL",
+   "E3": "FAIL"
+  },
+  "question": "Do the recorded powerful-pair tables of the Erdos-Mollin-Walsh supplement pass the authors' recorded-data checks and an independent row-by-row check (each row a powerful pair with a prime dividing the third term exactly once)?",
+  "source": {
+   "openai_math_commit": "d8a83e95f2784780115951f4e26343f0de305676",
+   "supplement": "preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/verification/computations"
+  }
+ },
+ "receipt_sha256": "1127235b12c1eba5026a1b4de5480aad963f62cdd44bda850a1e52d3a2b0d2fe",
+ "runtime_unhashed": {
+  "host": "node-a"
+ }
+}

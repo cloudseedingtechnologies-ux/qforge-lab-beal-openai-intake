@@ -1,0 +1,18 @@
+{
+ "ceiling": "EXACT finite computation; supports Corollary 7.3 only, which the Beal proof does not use.",
+ "falsifier": "A coprime hit or a checksum mismatch.",
+ "id": "BE5",
+ "inputs_sha256": {},
+ "not_claimed": [
+  "Beal's conjecture"
+ ],
+ "owner": "Charmander (CPU now; GPU only after the current GPU job releases its lease)",
+ "planted": [
+  "drop the v2(xy)=3 case split -> counts must change"
+ ],
+ "question": "Does the Corollary 7.3 full-number search (3-full integers, cases I below 2^57 and II below 2^65, 36,322,495,092 pairs) reproduce zero coprime hits and the recorded mod 2^64 checksums?",
+ "rank": 6,
+ "receipt_path": "(pending)",
+ "reviewer": "Cobalt",
+ "status": "OPEN"
+}

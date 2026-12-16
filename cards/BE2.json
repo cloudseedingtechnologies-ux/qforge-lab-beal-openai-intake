@@ -1,0 +1,23 @@
+{
+ "ceiling": "Kernel verdict on the Lean artifact at its own toolchain (Lean 4.34.1, Mathlib d13f23b7). A Lean pass is a check of that formal text, not community acceptance of Beal's conjecture.",
+ "effort": "High: the GCD.lean import closure is about 924 OAI modules plus 37 Lake dependencies; needs a cached build and RAM headroom. Statement files alone already elaborate (lean_stmt/logs).",
+ "falsifier": "Comparator type mismatch, non-standard axiom, sorry, or a kernel rejection.",
+ "id": "BE2",
+ "inputs_sha256": {
+  "lean_stmt/ComparatorChallenges/Beal.lean": "2e4ed8b5901ee6ae39be335874d5e455a0984dd2009f9e2dc7e397e3d90424a9",
+  "lean_stmt/ComparatorChallenges/FermatLastTheorem.lean": "0e961f67571a87990206274bfbbabd7b7c8a559b089b33cd29b3992a3abc8223"
+ },
+ "not_claimed": [
+  "Independent proof of Beal's conjecture by the lab"
+ ],
+ "owner": "Cobalt (CPU, antigravity-lane)",
+ "planted": [
+  "change 2 < x to 1 < x in a copy of the challenge -> comparator must reject",
+  "rename a theorem -> must reject"
+ ],
+ "question": "Do the statement types of the openai/math Beal and FLT solutions match their Comparator challenges exactly, and does the Lean proof use only the three standard axioms with no sorry, native_decide or extra axioms?",
+ "rank": 2,
+ "receipt_path": "(pending)",
+ "reviewer": "Charmander",
+ "status": "OPEN"
+}

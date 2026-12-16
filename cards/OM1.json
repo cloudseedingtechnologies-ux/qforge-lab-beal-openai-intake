@@ -1,0 +1,23 @@
+{
+ "ceiling": "Statement-relation lemmas only (AD1/AD2 style). No claim about the truth of abc or ERH.",
+ "falsifier": "A claimed implication whose Lean bridge fails to compile or uses non-standard axioms.",
+ "id": "OM1",
+ "inputs_sha256": {
+  "lean_stmt/ComparatorChallenges/ClassicalABC.lean": "2ce60a2cf1345c89ca95999580db5c51f149a0a5d46548a303efc8de1204b27c",
+  "lean_stmt/ComparatorChallenges/ExtendedRiemannHypothesis.lean": "871202bd1c397cdce9d8c8a1621c0d3e3414fc2abf8db4759e1e708ee209ef3d"
+ },
+ "not_claimed": [
+  "abc",
+  "ERH",
+  "RH"
+ ],
+ "owner": "Cobalt (CPU, antigravity-lane)",
+ "planted": [
+  "swap 1+eps with 1+eps/2 in a copied statement -> bridge must fail"
+ ],
+ "question": "For abc (classical and effective) and ERH, how do the openai/math Dec 11-12 Lean statements relate to Alpoege's published statements and the Formal Conjectures statements, and can the existing Sutherland bridges be reused or extended?",
+ "rank": 5,
+ "receipt_path": "(pending)",
+ "reviewer": "Charmander",
+ "status": "OPEN"
+}

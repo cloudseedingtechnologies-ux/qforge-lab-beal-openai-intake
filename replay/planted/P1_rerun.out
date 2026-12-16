@@ -1,0 +1,1 @@
+{"N": 144115188075855872, "S_size": 23299, "T_size": 546773, "checker": "check_hits.py", "errors": ["w not in T ('sum', 81, 256)", "completeness recount differs: (167, 258, 0, 0)"], "min_gcd_over_hits": 1, "pairs": 271433350, "recorded_hits": 426, "recount_diff_coprime": 0, "recount_diff_hits": 258, "recount_sum_coprime": 0, "recount_sum_hits": 167, "verdict": "FAIL"}

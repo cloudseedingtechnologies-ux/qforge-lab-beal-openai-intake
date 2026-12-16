@@ -1,0 +1,1 @@
+{"checker": "emw_indep_check.py", "scope": "recorded rows only; completeness of the enumeration not checked", "step1": {"bad_rows": [["8", "1", "2", "3", "1", "11", "4"]], "distinct_n": 46, "rows": 46}, "step2": {"bad_rows": [], "distinct_n": 15, "rows": 15}, "verdict": "FAIL", "version": 2}

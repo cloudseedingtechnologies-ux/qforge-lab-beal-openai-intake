@@ -1,0 +1,6 @@
+ComparatorChallenges/EffectiveABC.lean:59:8: warning: declaration uses `sorry`
+ComparatorChallenges/EffectiveABC.lean:67:8: warning: declaration uses `sorry`
+ComparatorChallenges/EffectiveABC.lean:73:8: warning: declaration uses `sorry`
+ComparatorChallenges/EffectiveABC.lean:79:8: warning: declaration uses `sorry`
+ComparatorChallenges/EffectiveABC.lean:86:8: warning: declaration uses `sorry`
+ComparatorChallenges/EffectiveABC.lean:96:8: warning: declaration uses `sorry`

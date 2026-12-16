@@ -1,0 +1,22 @@
+{
+ "ceiling": "EXACT row check now; completeness only after the enumerations are rerun.",
+ "falsifier": "A recorded row that is not a powerful pair, or whose witness prime does not divide the third term exactly once; a rerun enumeration with different pairs.",
+ "id": "BE3",
+ "inputs_sha256": {
+  "src/emw_indep_check.py": "b61cba7df22df706b9a6f34d7830ed9191acd6821472837ade9dea4ea078c5ab"
+ },
+ "not_claimed": [
+  "Erdos-Mollin-Walsh theorem"
+ ],
+ "owner": "Cobalt (CPU, antigravity-lane)",
+ "planted": [
+  "E1 wrong witness prime -> replay/emw/planted/E1.out",
+  "E2 broken n+2 decomposition -> replay/emw/planted/E2.out",
+  "E3 broken n+1 decomposition -> replay/emw/planted/E3.out"
+ ],
+ "question": "Do the recorded Erdos-Mollin-Walsh powerful-pair tables (46 + 15 rows) and, later, the full lattice enumerations replay independently?",
+ "rank": 3,
+ "receipt_path": "receipts/EMW_TABLES_RECEIPT.json",
+ "reviewer": "Charmander",
+ "status": "PARTIAL: row checks done"
+}

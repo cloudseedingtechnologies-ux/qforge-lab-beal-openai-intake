@@ -1,0 +1,1 @@
+{"checker": "check_hits.py", "errors": ["non-RFC-8259 constant in JSON: NaN"], "verdict": "FAIL"}

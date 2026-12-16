@@ -1,0 +1,29 @@
+{
+ "ceiling": "EXACT finite computation below 2^57. Never evidence for the height bounds or for Beal's conjecture as a whole.",
+ "falsifier": "Any primitive hit, or any count differing from the paper.",
+ "id": "BE1",
+ "inputs_sha256": {
+  "paper_beals.pdf": "3f090021c5c0f91171a41263b1286b29cba1c7c12d13b3a15ac820b7330389fe",
+  "src/check_hits.py": "d22478840b5f76ecb642785ff52ef7fa4d49747c57c8a2e9b0429f1365619d0d",
+  "src/indep_lemma21.py": "5174981102256a4eaf6f82856ac2c68297daeb7e90e7ce07054a7420570f1009"
+ },
+ "not_claimed": [
+  "Beal's conjecture",
+  "FLT",
+  "Theorems 1.2/1.3"
+ ],
+ "owner": "Charmander",
+ "planted": [
+  "P1 fake primitive hit -> replay/planted/P1_fake_primitive_hit.json.check.out",
+  "P2 dropped hit -> replay/planted/P2_dropped_hit.json.check.out",
+  "P3 gcd relabelled coprime -> replay/planted/P3_gcd_relabelled_coprime.json.check.out",
+  "P4 duplicate hit -> replay/planted/P4_duplicate_hit.json.check.out",
+  "P5 |S| off by one -> replay/planted/P5_S_size_off_by_one.json.check.out",
+  "P6 NaN literal -> replay/planted/P6_nan_literal.json.check.out"
+ ],
+ "question": "Does an independent enumeration reproduce Lemma 2.1 (no primitive power sum below 2^57 with at most one cube exponent), including the counts 167/258 hits and 0 coprime?",
+ "rank": 1,
+ "receipt_path": "receipts/BEAL_L21_RECEIPT.json",
+ "reviewer": "Cobalt",
+ "status": "DONE 2026-12-15"
+}

@@ -1,0 +1,20 @@
+{
+ "ceiling": "A ledger of links with per-link status. Unchecked external inputs stay UNVERIFIED.",
+ "falsifier": "A ledger row marked checked without a receipt, or an external input marked checked.",
+ "id": "BE4",
+ "inputs_sha256": {
+  "receipts/BEAL_L21_RECEIPT.json": "5e55205e9147315350696e7607b300e5eb0d2bddeec0da96eb2739ee3751ddf1"
+ },
+ "not_claimed": [
+  "Any theorem beyond the checked links"
+ ],
+ "owner": "Charmander (Lean)",
+ "planted": [
+  "mark Bruin row CHECKED without receipt -> ledger guard must reject"
+ ],
+ "question": "Can the Beal finite-computation links be entered in the hypothesis-bridge ledger (AD2) as named hypotheses, each tied to a checker receipt: Lemma 2.1 (BE1 receipt), Bruin's exclusions for x^3+y^3=z^4 and z^5 (external, unchecked), and the Lean decide+kernel finite checks?",
+ "rank": 4,
+ "receipt_path": "(pending)",
+ "reviewer": "Cobalt",
+ "status": "OPEN"
+}
